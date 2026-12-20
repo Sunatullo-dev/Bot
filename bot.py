@@ -3,7 +3,6 @@ from aiogram import Bot, Dispatcher, types
 from aiogram.filters import CommandStart
 from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 
-TOKEN = "8533681990:AAFY87MifOKDiui3oaKXUTH4SvUkaCIpRHA"
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
